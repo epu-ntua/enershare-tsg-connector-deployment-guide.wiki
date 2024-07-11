@@ -1,5 +1,3 @@
-## Requirements
-
 ### 1. Setup deployment environment.
 
 Install the [microk8s](https://microk8s.io/) system. This requires:
