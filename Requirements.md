@@ -1,4 +1,4 @@
-### 1. Setup deployment environment.
+# 1. Setup deployment environment.
 
 Install the [microk8s](https://microk8s.io/) system. This requires:
 - An Ubuntu 22.04 LTS, 20.04 LTS, 18.04 LTS or 16.04 LTS environment to run the commands (or another operating system which supports snapd - see the snapd documentation)
@@ -7,7 +7,7 @@ Install the [microk8s](https://microk8s.io/) system. This requires:
 
 See more details regarding its configuration in the [Prerequisites](#prerequisites) section
 
-### 2. Request dataspace certificates
+# 2. Request dataspace certificates
 
 You need to become a participant in a dataspace as well as create your connector credentials in the [Εnershare](https://daps.enershare.dataspac.es/#home) (or [TSG Playground](https://daps.playground.dataspac.es/#management)) dataspace. This is important to acquire the necessary certificate files and keys, as well as connector/partificant IDs (used in is secrets and `values.yaml` respectively). 
 1. Create an account at the Enershare Identity Provider
@@ -25,7 +25,7 @@ At the end of this step, a participant and connector (with appropriate IDs) shou
 
 Send a message to Maarten and Willem, or ask during one of the calls, to activate the certificates.
 
-### 3. SwaggerHub (Optional)
+# 3. SwaggerHub (Optional)
 
 (For provider connectors) you need to have uploaded your API's documentation in [SwaggerHub](https://app.swaggerhub.com/home), when deploying APIs through the connector. See more details regarding its use in the [Deployment](#deployment) section
 
