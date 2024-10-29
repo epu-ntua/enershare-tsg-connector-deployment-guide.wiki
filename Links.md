@@ -1,4 +1,3 @@
-## Links
 
 1. Reference docs: https://github.com/european-dynamics-rnd/enershare-ds-components​
 2. Identity Provider: https://daps.enershare.dataspac.es/#connectors​
