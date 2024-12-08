@@ -7,3 +7,4 @@
 6. Vocabulary Hub: https://energy.vocabulary-hub.eu/specifications ​
 7. Clearing House: https://enershare.eurodyn.com/dashboard ​
 8. TSG Connector Installation: https://github.com/epu-ntua/enershare-tsg-connector-deployment-guide
+8. TSG Connector Configuration docs: https://artifacthub.io/packages/helm/tsg/tsg-connector#core-container
