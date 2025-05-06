@@ -1,1 +1,1 @@
-Welcome to the enershare-tsg-connector-deployment-guide wiki!
+Welcome to the enershare-tsg-connector-deployment-guide wiki! This repository contains the installation instructions for the TSG IDS Connector customized to the specifications of NTUA as part of the Enershare project. It is the basis for deploying and configuring the components related to the connector (core container, administration UI, and data apps). The guide has been heavily inspired by TSG's [guide](https://gitlab.com/tno-tsg/projects/enershare).
