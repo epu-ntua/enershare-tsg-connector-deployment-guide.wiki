@@ -8,3 +8,4 @@
 7. Clearing House: https://enershare.eurodyn.com/dashboard ​
 8. TSG Connector Installation: https://github.com/epu-ntua/enershare-tsg-connector-deployment-guide
 8. TSG Connector Configuration docs: https://artifacthub.io/packages/helm/tsg/tsg-connector#core-container
+9. Marketplace docs: https://gitlab.com/dt-iot/enershare/marketplace-gui/-/tree/main/docs?ref_type=heads
