@@ -26,12 +26,12 @@
 
 This guide walks you through the steps to download data artifacts using the **ENERSHARE Marketplace**. I will be using as an example one of our deployed connectors at NTUA premises
 
-### 🛠 Prerequisites
+### Prerequisites
 
 - Access to [ENERSHARE Marketplace](https://enershare.zapto.org:4173/data-free#)
 - Access to your connector’s UI dashboard
 
-### 🔹 1. Access the ENERSHARE Marketplace
+### 1. Access the ENERSHARE Marketplace
 
 - Navigate to the **Resources** tab.
 - Click on **Free Data**.
@@ -39,13 +39,13 @@ This guide walks you through the steps to download data artifacts using the **EN
 
 <img src="https://github.com/user-attachments/assets/75131683-6e37-4d9c-b487-30c76b58e495" width="600"/>
 
-### 🔹 2. Retrieve Dataset Details
+### 2. Retrieve Dataset Details
 
 - Check the **AccessUrl** and **ConnectorID** on the dataset details page.
 
 <img src="https://github.com/user-attachments/assets/1ff15acc-fb12-4b42-aec6-b8fe05aaca95" width="600"/>
 
-### 🔹 3. Use the Connector Dashboard
+### 3. Use the Connector Dashboard
 
 - Go to your connector dashboard:  
   `https://enershare.epu.ntua.gr/ntua-consumer/ui/#/selfdescription/request`
@@ -58,7 +58,7 @@ This guide walks you through the steps to download data artifacts using the **EN
 
 <img src="https://github.com/user-attachments/assets/d1ec671e-6da9-4eec-a4a9-7cad6bd56dd5" width="600"/>
 
-### 🔹 4. Request the Data
+### 4. Request the Data
 
 - In the returned catalog, click on **resources**
 - Select the appropriate artifact and click **Request Contract**
@@ -67,13 +67,8 @@ This guide walks you through the steps to download data artifacts using the **EN
 
 <img src="https://github.com/user-attachments/assets/14b7bd1b-cdd3-4eea-b411-3fa82b346742" width="600"/>
 
-### ✅ 5. Download Complete
+### 5. Download Complete
 
 The dataset should now be downloading to your local device.
 
 ---
-
-## 📸 Example Workflow
-
-![Workflow Screenshot](https://images.tango.us/workflows/a073ffa1-49b3-4982-bb21-b258009dda13/cover/0a91cc19-25ee-4d9d-925c-790edbd0e27c.png)
-
